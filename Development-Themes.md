@@ -1,9 +1,10 @@
-Fig1. Overview
-
 ## Dockerize CAT imaging pathway
 
-## "Swarm" CAT imaging pathway
+## "Docker-compose" CAT imaging pathway
 
 ## CWL CAT database pathway
 
 ## Distributed computational resources in the cloud (using Docker)
+
+
+Fig1. Overview of the to-be-developed infrastructure
