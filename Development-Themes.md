@@ -6,5 +6,5 @@
 
 ### Distributed computational resources in the cloud (using Docker)
 
-
+![](https://github.com/maastroclinic/DataFAIRifier/blob/master/Overview.png)
 Fig1. Overview of the to-be-developed infrastructure
