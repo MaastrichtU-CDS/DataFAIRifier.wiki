@@ -3,7 +3,7 @@ To create an environment independent standardized CAT installation all software 
 * Clinical Trial Processor (http://mircwiki.rsna.org/index.php?title=MIRC_CTP)
 * PostgreSQL CAT Key-Database
 * DCM4CHE PACS (http://www.dcm4che.org/)
-* MAASTRO MIA
+* MAASTRO MIA (https://github.com/maastroclinic/)
 * SeDI (http://semantic-dicom.org/)
 * Blazegraph (https://www.blazegraph.com/)
 
