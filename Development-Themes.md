@@ -16,7 +16,7 @@ Using Pentaho containers and CWL build a standardized data mining workflow.
 http://www.commonwl.org/draft-3/UserGuide.html
 
 ### Distributed computational resources in the cloud (using Docker)
-
+To limit the local hardware required to build CAT connectors for the network, moving the image analysis to the cloud is an interesting use-case. To do this we need to modify the MIA framework in a way that all the micro-services can run at a centralized location with a local file and result service. The biggest challenge is changing the current universal worker module to use JSON input instead of the DICOM files.
 
 ![](https://github.com/maastroclinic/DataFAIRifier/blob/master/Overview.png)
 Fig1. Overview of the to-be-developed infrastructure
