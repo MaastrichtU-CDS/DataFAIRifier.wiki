@@ -6,11 +6,17 @@ To create an environment independent standardized CAT installation all software 
 * MAASTRO MIA
 * SeDI (http://semantic-dicom.org/)
 * Blazegraph (https://www.blazegraph.com/)
-### "Docker-compose" CAT imaging pathway
+
+### Docker-compose CAT imaging pathway
+After all components are Docker-ized they need to be collected into a network/vlan of containers to enable communication and data transfer between containers. It should be possible to build the entire pathway in one Docker-compose to be re-used.
 
 ### CWL CAT database pathway
+The Common Workflow Language enables could provide a standardized framework to run our data mining programs/scripts/etc.
+Using Pentaho containers and CWL build a standardized data mining workflow.
+http://www.commonwl.org/draft-3/UserGuide.html
 
 ### Distributed computational resources in the cloud (using Docker)
+
 
 ![](https://github.com/maastroclinic/DataFAIRifier/blob/master/Overview.png)
 Fig1. Overview of the to-be-developed infrastructure
