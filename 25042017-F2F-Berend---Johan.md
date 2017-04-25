@@ -9,6 +9,7 @@
 CWLTool works under ubuntu, only pentaho has an issue finding the starting point.
 D2r works as well, only needs an extra curl step and a workflow to orchestrate everything
 curl: needs `-d @filename` to work, will try this during hack hack hack
+CWL documentation can be found [here](http://www.commonwl.org/v1.0/)
 
 ### Todo CWL
 * Pentaho check why it fails on execution in cmdline
