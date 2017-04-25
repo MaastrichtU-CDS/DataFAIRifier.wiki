@@ -12,9 +12,9 @@ curl: needs `-d @filename` to work, will try this during hack hack hack
 CWL documentation can be found [here](http://www.commonwl.org/v1.0/)
 
 ### Todo CWL
-* Pentaho check why it fails on execution in cmdline
-* curl adding file contents in CWL
-* Make workflow which does all steps
+* [DONE] Pentaho check why it fails on execution in cmdline
+* curl adding file contents in CWL ==> $(self.basename) could maybe help
+* [DONE] Make workflow which does all steps
 * put complete workflow (including tools) in docker container
 
 ## Status query expansion
