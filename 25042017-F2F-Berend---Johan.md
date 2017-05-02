@@ -2,7 +2,6 @@
 * Status CWL
 * Status query expansion
 * Lunch 12:30
-* Update Adriënne (13:30)
 * Discuss continuing plan & hack hack hack....
 
 ## Status CWL
