@@ -5,13 +5,30 @@ Attending: Johan / Berend / Martine
 * Data collection @Maastro
     * Talked to Andre. Needs MTA, template sent & filling in
     * Need to also request this at IRB (which takes longer)
-* Status overtime request
+* Status extension request
+    * There hasn't been an MT
 * R2RML GUI Tools
+    * Voornamelijk bezig geweest met paper.
+    * Onafhankelijk van elkaar even kijken wat we kunnen vinden
+        * 3rd week Jan tested tools and doing comparison.
 * Ontop RDF Validation
+    * Started on paper for evaluation, also to think about which things to explicitly write down.
+        * Why converting data?
+            * Linked data & terminology description op laag mogelijk niveau
+            * Automatiseren van applicaties op één datastructuur
+        * What is difference between D2R & R2RML
+            * D2R: old & legacy, not supported/developed anymore. SPARQL was not fully implemented.
+            * R2RML: official W3C standard, Ontop supports R2RML as one of the applications
+        * Shape Expressions / validation: 
+            * https://github.com/jvsoest/ShEx
+            * ROO was the base for Shape Expressions
 
 ### Action Items
 * [Johan] Finalize MTA
 * [Johan] File IRB data request at Maastro
+* [Martine] Setup evaluatie uitweren
+* [Johan / Berend] Kijken elke R2RML tools er zijn
+    * [Johan / Berend] Januari: testing tools for comparison
 
 
 ## 22-11-2017
