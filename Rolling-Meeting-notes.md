@@ -2,15 +2,17 @@
 Attending: Johan / Berend / Martine
 
 ### Agenda & Discussion
-
 * Data collection @Maastro
-  * Talked to Andre. Needs MTA, template sent & filling in
-  * Need to also request this at IRB (which takes longer)
+    * Talked to Andre. Needs MTA, template sent & filling in
+    * Need to also request this at IRB (which takes longer)
 * Status overtime request
 * R2RML GUI Tools
 * Ontop RDF Validation
 
 ### Action Items
+* [Johan] Finalize MTA
+* [Johan] File IRB data request at Maastro
+
 
 ## 22-11-2017
 Adrienne / Johan
@@ -45,6 +47,6 @@ Adrienne / Johan
 * binnenkort met z'n 3en samen zitten (na komende week)
 
 ### Action items
-* [Johan / Berend] datums plannen
-* [Johan / Martine] datums plannen
-* [Johan / Adrienne] Verlenging project aanvragen (binnen nu en 3 weken; via mail: Andre moet sturen naar Adrienne, wordt dan in MT besproken)
+* ~~[Johan / Berend] datums plannen~~
+* ~~[Johan / Martine] datums plannen~~
+* ~~[Johan / Adrienne] Verlenging project aanvragen (binnen nu en 3 weken; via mail: Andre moet sturen naar Adrienne, wordt dan in MT besproken)~~
