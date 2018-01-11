@@ -42,7 +42,9 @@ Evaluation of the systems on two aspects:
 Description of patient data 
 
 ### Gold Standard
-_MdV: I think Shape Expressions are not the type of gold standard that we are looking for. As I understand, shape expressions are used to assess whether RDF data complies to  a schema, i.e., whether these are correctly and logically modeled. What we are looking for, is a way to assess whether the query we ask to our system returns the expected results. I think we need a type of evaluation which is called ‘SPARQL benchmarking’. As there possibly is no suitable benchmark available, we may have to develop our own._
+_MdV: I think Shape Expressions are not the type of gold standard that we are looking for. As I understand, shape expressions are used to assess whether RDF data complies to  a schema, i.e., whether these are correctly and logically modeled. Whether this schema is suitable for the project is not relevant in this context.
+
+What we are looking for in this project, is a way to assess whether the query we ask to our system returns the expected, i.e., a complete and correct, set of results. Therefore, I think we need a type of evaluation which is called ‘SPARQL benchmarking’. As there possibly is no suitable benchmark available, we may have to develop our own._
 
 ## Results
 Precsison and recall (compared to benchmark) of query results for the two systems 
